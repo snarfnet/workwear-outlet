@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作業着OUTLET | バートル・コーコス・寅一・アイズフロンティア・TSdesign セール情報</title>
+<meta name="description" content="バートル、コーコス、寅一、アイズフロンティア、TSdesignの大幅値引き・アウトレット品をまとめて紹介。毎日自動更新。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Oswald:wght@600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0f172a;
+    --navy2: #1e293b;
+    --yellow: #f59e0b;
+    --yellow2: #fbbf24;
+    --red: #dc2626;
+    --red2: #ef4444;
+    --green: #16a34a;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --text2: #475569;
+    --text3: #94a3b8;
+    --border: rgba(0,0,0,0.08);
+  }
+
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); }
+
+  /* ===== HEADER ===== */
+  .header {
+    background: var(--navy);
+    padding: 0 20px;
+    position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  }
+  .header-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  .logo { display: flex; align-items: baseline; gap: 2px; }
+  .logo-main { font-family: 'Oswald', sans-serif; font-size: 22px; color: white; letter-spacing: 1px; }
+  .logo-main span { color: var(--yellow); }
+  .logo-sub { font-size: 10px; color: rgba(255,255,255,0.4); margin-left: 8px; }
+  .header-right { display: flex; align-items: center; gap: 10px; }
+  .live-badge {
+    display: flex; align-items: center; gap: 5px;
+    background: rgba(22,163,74,0.15); border: 1px solid rgba(22,163,74,0.4);
+    color: #4ade80; font-size: 11px; padding: 4px 10px; border-radius: 20px;
+  }
+  .live-dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  /* ===== TICKER ===== */
+  .ticker-wrap { background: var(--yellow); overflow: hidden; padding: 7px 0; }
+  .ticker-inner { display: inline-flex; gap: 60px; animation: scroll 30s linear infinite; white-space: nowrap; }
+  .ticker-inner span { font-size: 12px; font-weight: 700; color: var(--navy); }
+  .ticker-inner span::before { content: "🔥 "; }
+  @keyframes scroll { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+    padding: 28px 20px; text-align: center;
+    border-bottom: 3px solid var(--yellow);
+  }
+  .hero h1 { font-family: 'Oswald', sans-serif; font-size: 28px; color: white; letter-spacing: 2px; }
+  .hero h1 em { color: var(--yellow); font-style: normal; }
+  .hero-sub { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 6px; }
+  .hero-makers { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 14px; }
+  .maker-pill {
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.85); font-size: 11px; padding: 4px 12px; border-radius: 20px;
+    font-weight: 500;
+  }
+
+  /* ===== FILTERS ===== */
+  .controls {
+    background: white; border-bottom: 1px solid var(--border);
+    position: sticky; top: 56px; z-index: 90;
+  }
+  .controls-inner {
+    max-width: 1200px; margin: 0 auto; padding: 12px 20px;
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .ctrl-label { font-size: 11px; color: var(--text3); font-weight: 500; margin-right: 2px; }
+  .btn-filter {
+    font-size: 12px; font-weight: 500; padding: 6px 14px;
+    border-radius: 20px; border: 1px solid var(--border);
+    background: white; color: var(--text2); cursor: pointer;
+    transition: all 0.15s; font-family: 'Noto Sans JP', sans-serif;
+  }
+  .btn-filter:hover { background: var(--bg); }
+  .btn-filter.active { background: var(--navy); color: white; border-color: var(--navy); }
+  .btn-filter.active-red { background: var(--red); color: white; border-color: var(--red); }
+  .sort-select {
+    margin-left: auto; font-size: 12px; padding: 6px 10px;
+    border: 1px solid var(--border); border-radius: 8px;
+    background: white; color: var(--text2); cursor: pointer;
+    font-family: 'Noto Sans JP', sans-serif;
+  }
+
+  /* ===== MAIN ===== */
+  .main { max-width: 1200px; margin: 0 auto; padding: 20px 20px 60px; }
+
+  .section-head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .section-title { font-size: 14px; font-weight: 700; color: var(--text); display: flex; align-items: center; gap: 8px; }
+  .count-chip { background: var(--navy); color: white; font-size: 11px; padding: 2px 8px; border-radius: 10px; }
+
+  /* ===== GRID ===== */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+
+  .card {
+    background: var(--card); border-radius: 12px;
+    border: 1px solid var(--border); overflow: hidden;
+    transition: transform 0.15s, box-shadow 0.15s;
+    display: flex; flex-direction: column;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+
+  .card-thumb {
+    aspect-ratio: 1; overflow: hidden; position: relative;
+    background: #f8fafc;
+  }
+  .card-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 8px; }
+  .card-thumb-placeholder {
+    width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+    font-size: 52px; background: #f8fafc;
+  }
+
+  .badges { position: absolute; top: 8px; left: 8px; display: flex; flex-direction: column; gap: 4px; }
+  .badge {
+    font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 4px;
+    line-height: 1.4; width: fit-content;
+  }
+  .badge-off { background: var(--red); color: white; }
+  .badge-outlet { background: var(--yellow); color: var(--navy); }
+  .badge-maker { background: var(--navy); color: white; }
+
+  .card-body { padding: 10px 12px; flex: 1; display: flex; flex-direction: column; }
+  .card-maker { font-size: 10px; color: var(--text3); font-weight: 500; margin-bottom: 2px; }
+  .card-name {
+    font-size: 12px; font-weight: 500; color: var(--text);
+    line-height: 1.4; flex: 1;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .price-block { margin-top: 8px; }
+  .price-now { font-size: 18px; font-weight: 700; color: var(--red); font-family: 'Oswald', sans-serif; }
+  .price-now sup { font-size: 12px; }
+  .price-meta { display: flex; align-items: center; gap: 6px; margin-top: 2px; }
+  .price-was { font-size: 11px; color: var(--text3); text-decoration: line-through; }
+  .price-save { font-size: 10px; background: #fef2f2; color: var(--red); padding: 1px 6px; border-radius: 4px; font-weight: 700; }
+  .review-row { display: flex; align-items: center; gap: 4px; margin-top: 6px; }
+  .stars { color: var(--yellow); font-size: 11px; }
+  .review-count { font-size: 10px; color: var(--text3); }
+
+  .card-footer { padding: 0 12px 12px; }
+  .btn-shop {
+    display: block; width: 100%; text-align: center; padding: 8px;
+    border-radius: 8px; font-size: 12px; font-weight: 700;
+    text-decoration: none; transition: opacity 0.15s;
+    font-family: 'Noto Sans JP', sans-serif;
+  }
+  .btn-shop:hover { opacity: 0.85; }
+  .btn-amazon { background: #ff9900; color: #111; }
+  .btn-rakuten { background: #bf0000; color: white; }
+
+  /* ===== LOADING ===== */
+  .loading { text-align: center; padding: 60px 0; }
+  .spinner {
+    width: 36px; height: 36px; border: 3px solid var(--border);
+    border-top-color: var(--navy); border-radius: 50%;
+    animation: spin 0.7s linear infinite; margin: 0 auto 16px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .loading p { font-size: 13px; color: var(--text3); }
+
+  /* ===== ERROR / SETUP ===== */
+  .setup-box {
+    background: white; border-radius: 12px; border: 1px solid var(--border);
+    padding: 28px; max-width: 600px; margin: 40px auto;
+  }
+  .setup-box h2 { font-size: 16px; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .setup-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin-bottom: 10px; }
+  .setup-step { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .step-num {
+    width: 24px; height: 24px; border-radius: 50%; background: var(--navy);
+    color: white; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 2px;
+  }
+  .step-text { font-size: 13px; color: var(--text2); line-height: 1.6; }
+  .step-text a { color: #2563eb; }
+  .code-input {
+    width: 100%; padding: 10px 12px; border: 1px solid var(--border);
+    border-radius: 8px; font-size: 13px; margin-top: 8px; font-family: monospace;
+  }
+  .btn-save {
+    margin-top: 12px; padding: 10px 24px; background: var(--navy); color: white;
+    border: none; border-radius: 8px; font-size: 13px; font-weight: 700;
+    cursor: pointer; font-family: 'Noto Sans JP', sans-serif;
+  }
+  .btn-save:hover { background: var(--navy2); }
+
+  /* ===== FOOTER ===== */
+  .footer { background: var(--navy); color: rgba(255,255,255,0.5); text-align: center; padding: 24px; font-size: 11px; line-height: 1.8; }
+
+  /* ===== EMPTY ===== */
+  .empty { text-align: center; padding: 60px 20px; color: var(--text3); }
+  .empty p { font-size: 14px; }
+
+  @media(max-width: 600px) {
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .hero h1 { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-main">作業着<span>OUTLET</span></span>
+      <span class="logo-sub">毎日自動更新</span>
+    </div>
+    <div class="header-right">
+      <div class="live-badge"><div class="live-dot"></div>自動更新中</div>
+    </div>
+  </div>
+</header>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-inner" id="ticker">
+    <span>バートル 最大70%OFF</span>
+    <span>コーコス アウトレット品あり</span>
+    <span>寅一 夏物セール中</span>
+    <span>アイズフロンティア 在庫処分</span>
+    <span>TS Design 特価品</span>
+    <span>バートル 最大70%OFF</span>
+    <span>コーコス アウトレット品あり</span>
+    <span>寅一 夏物セール中</span>
+    <span>アイズフロンティア 在庫処分</span>
+    <span>TS Design 特価品</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>人気作業着ブランドの<em>セール・アウトレット</em>をまとめて比較</h1>
+  <p class="hero-sub">楽天市場の公式データを毎日自動取得 ｜ 割引率の高い順に表示</p>
+  <div class="hero-makers">
+    <span class="maker-pill">バートル</span>
+    <span class="maker-pill">コーコス</span>
+    <span class="maker-pill">寅一</span>
+    <span class="maker-pill">アイズフロンティア</span>
+    <span class="maker-pill">TS Design</span>
+  </div>
+</div>
+
+<!-- CONTROLS -->
+<div class="controls">
+  <div class="controls-inner">
+    <span class="ctrl-label">メーカー：</span>
+    <button class="btn-filter active" data-maker="all">すべて</button>
+    <button class="btn-filter" data-maker="バートル">バートル</button>
+    <button class="btn-filter" data-maker="コーコス">コーコス</button>
+    <button class="btn-filter" data-maker="寅一">寅一</button>
+    <button class="btn-filter" data-maker="アイズフロンティア">アイズフロンティア</button>
+    <button class="btn-filter" data-maker="TSdesign">TS Design</button>
+    <select class="sort-select" id="sortSelect">
+      <option value="discount">割引率が高い順</option>
+      <option value="price_asc">価格が安い順</option>
+      <option value="price_desc">価格が高い順</option>
+      <option value="review">レビュー数順</option>
+    </select>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- API KEY SETUP (shown if no key) -->
+  <div class="setup-box" id="setupBox" style="display:none;">
+    <h2>⚙️ 初期設定が必要です</h2>
+    <p>楽天商品APIのキーを設定すると、リアルタイムで商品情報が自動取得されます。<br>設定は1回だけでOKです。</p>
+
+    <div class="setup-step">
+      <div class="step-num">1</div>
+      <div class="step-text">
+        <strong>楽天デベロッパーに登録（無料）</strong><br>
+        <a href="https://webservice.rakuten.co.jp/" target="_blank">https://webservice.rakuten.co.jp/</a> にアクセスし、アプリを作成してください。
+      </div>
+    </div>
+    <div class="setup-step">
+      <div class="step-num">2</div>
+      <div class="step-text">
+        <strong>楽天アフィリエイトに登録（無料）</strong><br>
+        <a href="https://affiliate.rakuten.co.jp/" target="_blank">https://affiliate.rakuten.co.jp/</a> で登録し、アフィリエイトIDを取得してください。
+      </div>
+    </div>
+    <div class="setup-step" style="border:none;">
+      <div class="step-num">3</div>
+      <div class="step-text">
+        <strong>取得したキーを下に入力してください</strong>
+      </div>
+    </div>
+
+    <input type="text" class="code-input" id="inputAppId" placeholder="楽天アプリID（例：1234567890123456789）">
+    <input type="text" class="code-input" id="inputAffId" placeholder="楽天アフィリエイトID（例：XXXXXXXX.XXXXXXXX）" style="margin-top:8px;">
+    <button class="btn-save" onclick="saveKeys()">保存して商品を取得する</button>
+  </div>
+
+  <!-- PRODUCTS SECTION -->
+  <div id="productsSection">
+    <div class="section-head">
+      <div class="section-title">
+        <span id="sectionLabel">セール・アウトレット品</span>
+        <span class="count-chip" id="countChip">－</span>
+      </div>
+      <span style="font-size:11px;color:var(--text3);" id="updateTime"></span>
+    </div>
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>商品情報を取得中...</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="emptyMsg" style="display:none;">
+      <p>商品が見つかりませんでした。フィルターを変えてお試しください。</p>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>当サイトは楽天アフィリエイトプログラムに参加しています。</p>
+  <p>商品価格・在庫状況は楽天市場の情報に基づきます。実際の価格は変動する場合があります。</p>
+  <p style="margin-top:8px;">© 2025 作業着OUTLET</p>
+</footer>
+
+<script>
+// ============================================================
+//  設定
+// ============================================================
+const MAKERS = [
+  { key: "バートル",        query: "バートル 作業服 セール アウトレット" },
+  { key: "コーコス",        query: "コーコス CO-COS 作業服 セール" },
+  { key: "寅一",           query: "寅一 作業服 セール アウトレット" },
+  { key: "アイズフロンティア", query: "アイズフロンティア 作業服 セール" },
+  { key: "TSdesign",       query: "TS DESIGN TSデザイン 作業服 セール" },
+];
+
+// ============================================================
+//  キー管理
+// ============================================================
+function getKeys() {
+  return {
+    appId: localStorage.getItem('rakuten_app_id') || '',
+    affId: localStorage.getItem('rakuten_aff_id') || '',
+  };
+}
+function saveKeys() {
+  const appId = document.getElementById('inputAppId').value.trim();
+  const affId = document.getElementById('inputAffId').value.trim();
+  if (!appId) { alert('アプリIDを入力してください'); return; }
+  localStorage.setItem('rakuten_app_id', appId);
+  localStorage.setItem('rakuten_aff_id', affId);
+  document.getElementById('setupBox').style.display = 'none';
+  loadAllProducts();
+}
+
+// ============================================================
+//  楽天API取得
+// ============================================================
+async function fetchRakuten(appId, affId, keyword, page=1) {
+  const params = new URLSearchParams({
+    applicationId: appId,
+    affiliateId: affId || '',
+    keyword: keyword,
+    hits: 30,
+    page: page,
+    sort: '-reviewCount',
+    minPrice: 500,
+    format: 'json',
+    callback: '',
+  });
+  const url = `https://app.rakuten.co.jp/services/api/IchibaItem/Search/20220601?${params}`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error('API error ' + res.status);
+  return res.json();
+}
+
+// ============================================================
+//  割引率計算
+// ============================================================
+function calcDiscount(item) {
+  const price = item.itemPrice;
+  // 楽天APIには元値フィールドがないため、商品名に含まれる割引表示を解析
+  const name = item.itemName;
+  const m = name.match(/(\d+)%off|(\d+)%OFF|(\d+)％OFF|(\d+)％off/i);
+  if (m) return parseInt(m[1]||m[2]||m[3]||m[4]);
+  // タグ
+  const caption = (item.itemCaption||'');
+  const m2 = caption.match(/(\d+)%off|(\d+)%OFF/i);
+  if (m2) return parseInt(m2[1]||m2[2]);
+  return 0;
+}
+
+function isOutlet(item) {
+  const text = (item.itemName + item.itemCaption).toLowerCase();
+  return text.includes('アウトレット') || text.includes('outlet') || text.includes('在庫処分') || text.includes('訳あり');
+}
+
+// ============================================================
+//  カードHTML生成
+// ============================================================
+function cardHTML(item, makerKey) {
+  const price = item.itemPrice;
+  const name = item.itemName;
+  const img = item.mediumImageUrls?.[0]?.imageUrl || '';
+  const url = item.affiliateUrl || item.itemUrl;
+  const discount = calcDiscount(item);
+  const outlet = isOutlet(item);
+  const reviewAvg = item.reviewAverage || 0;
+  const reviewCount = item.reviewCount || 0;
+
+  const stars = '★'.repeat(Math.round(reviewAvg)) + '☆'.repeat(5 - Math.round(reviewAvg));
+
+  const badgesHTML = `
+    <div class="badges">
+      ${discount >= 10 ? `<span class="badge badge-off">${discount}%OFF</span>` : ''}
+      ${outlet ? `<span class="badge badge-outlet">OUTLET</span>` : ''}
+      <span class="badge badge-maker">${makerKey}</span>
+    </div>
+  `;
+
+  const thumbHTML = img
+    ? `<img src="${img}" alt="${name}" loading="lazy">`
+    : `<div class="card-thumb-placeholder">🧥</div>`;
+
+  return `
+    <div class="card" data-maker="${makerKey}" data-price="${price}" data-discount="${discount}" data-review="${reviewCount}">
+      <div class="card-thumb">
+        ${thumbHTML}
+        ${badgesHTML}
+      </div>
+      <div class="card-body">
+        <div class="card-maker">${makerKey}</div>
+        <div class="card-name">${name}</div>
+        <div class="price-block">
+          <div class="price-now"><sup>¥</sup>${price.toLocaleString()}</div>
+          ${discount > 0 ? `
+          <div class="price-meta">
+            <span class="price-save">${discount}%OFF</span>
+          </div>` : ''}
+        </div>
+        ${reviewAvg > 0 ? `
+        <div class="review-row">
+          <span class="stars">${stars}</span>
+          <span class="review-count">(${reviewCount}件)</span>
+        </div>` : ''}
+      </div>
+      <div class="card-footer">
+        <a href="${url}" target="_blank" rel="nofollow" class="btn-shop btn-rakuten">楽天で見る →</a>
+      </div>
+    </div>
+  `;
+}
+
+// ============================================================
+//  全メーカー取得
+// ============================================================
+let allItems = [];
+
+async function loadAllProducts() {
+  const { appId, affId } = getKeys();
+  if (!appId) {
+    document.getElementById('setupBox').style.display = 'block';
+    document.getElementById('loading').style.display = 'none';
+    return;
+  }
+
+  document.getElementById('loading').style.display = 'block';
+  document.getElementById('grid').innerHTML = '';
+  document.getElementById('emptyMsg').style.display = 'none';
+  allItems = [];
+
+  for (const maker of MAKERS) {
+    try {
+      const data = await fetchRakuten(appId, affId, maker.query);
+      const items = data.Items || [];
+      items.forEach(i => {
+        allItems.push({ item: i.Item, maker: maker.key });
+      });
+    } catch(e) {
+      console.warn(`${maker.key} の取得失敗:`, e);
+    }
+  }
+
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('updateTime').textContent = '更新：' + new Date().toLocaleString('ja-JP', {month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+  renderGrid();
+}
+
+// ============================================================
+//  表示
+// ============================================================
+function renderGrid() {
+  const makerFilter = document.querySelector('.btn-filter.active')?.dataset.maker || 'all';
+  const sort = document.getElementById('sortSelect').value;
+
+  let items = allItems.filter(({maker}) => makerFilter === 'all' || maker === makerFilter);
+
+  // ソート
+  items.sort((a, b) => {
+    if (sort === 'discount') return calcDiscount(b.item) - calcDiscount(a.item);
+    if (sort === 'price_asc') return a.item.itemPrice - b.item.itemPrice;
+    if (sort === 'price_desc') return b.item.itemPrice - a.item.itemPrice;
+    if (sort === 'review') return (b.item.reviewCount||0) - (a.item.reviewCount||0);
+    return 0;
+  });
+
+  const grid = document.getElementById('grid');
+  const empty = document.getElementById('emptyMsg');
+
+  if (items.length === 0) {
+    grid.innerHTML = '';
+    empty.style.display = 'block';
+    document.getElementById('countChip').textContent = '0件';
+    return;
+  }
+
+  empty.style.display = 'none';
+  document.getElementById('countChip').textContent = items.length + '件';
+  grid.innerHTML = items.map(({item, maker}) => cardHTML(item, maker)).join('');
+
+  // セクションラベル
+  const label = makerFilter === 'all' ? 'セール・アウトレット品' : makerFilter + ' のセール・特価品';
+  document.getElementById('sectionLabel').textContent = label;
+}
+
+// ============================================================
+//  イベント
+// ============================================================
+document.querySelectorAll('.btn-filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.btn-filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderGrid();
+  });
+});
+document.getElementById('sortSelect').addEventListener('change', renderGrid);
+
+// ============================================================
+//  初期化
+// ============================================================
+window.addEventListener('load', loadAllProducts);
+
+// 1時間ごとに自動更新
+setInterval(loadAllProducts, 60 * 60 * 1000);
+</script>
+</body>
+</html>
